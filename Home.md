@@ -16,16 +16,23 @@ We are the developing team .Obejotas and we had a dream and a mission. To make t
 
 * Oliver Santos (Artist)
 [Github:](https://github.com/Esnaiper)
+
 * Biel Liñán (Artist and designer)
 [Github:](https://github.com/Drauguer)
+
 * Salvador Bernadés (Artist)
 [Github:](https://github.com/SalvaBernades)
+
 * Samuel Martínez (Programmer)
 [Github:](https://github.com/Samu163)
+
 * David Lastra (Programmer and designer)
 [Github:](https://github.com/DavidLastra8)
+
 * Yiwei Ye (Audio and designer)
 [Github:](https://github.com/Yeeway69)
+
 * Àlex Becerra (Programmer and designer)
 [Github:](https://github.com/Bonnie041008)
+
 * Noel Colón (QA)> 
