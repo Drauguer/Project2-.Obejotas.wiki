@@ -35,4 +35,4 @@ We are the developing team .Obejotas and we had a dream and a mission. To make t
 * Àlex Becerra (Programmer and designer)
 [Github:](https://github.com/Bonnie041008)
 
-* Noel Colón (QA)> 
+* Noel Colón (QA and programmer)
