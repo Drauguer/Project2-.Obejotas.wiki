@@ -12,7 +12,6 @@ We are the developing team .Obejotas and we had a dream and a mission. To make t
 **Members of the team**
 
 * Dídac García (Programmer and designer)
-
 [Github:](https://github.com/D1dii)
 
 * Oliver Santos (Artist)
