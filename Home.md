@@ -3,13 +3,13 @@ Welcome to the Project2!
 
 ***
 
-**Who are we?**
+## **Who are we?**
 We are the developing team .Obejotas and we had a dream and a mission. To make the best rpg possible. From this dream we decided to create our own first game as a team: *inserte nombre*
 
 
 ***
 
-**Members of the team**
+## **Members of the team**
 
 * Dídac García (Programmer and designer)
 [Github:](https://github.com/D1dii)
