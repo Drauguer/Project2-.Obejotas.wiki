@@ -36,6 +36,7 @@ We are the developing team .Obejotas and we had a dream and a mission. To make t
 [Github:](https://github.com/Bonnie041008)
 
 * Noel Colón (QA and programmer)
+[Github:](https://github.com/Noelswag)
 
 ***
 
@@ -46,4 +47,4 @@ We are the developing team .Obejotas and we had a dream and a mission. To make t
 * [Art Bible](https://docs.google.com/document/d/1tO36nck2eDModA_PLfTSwdL6DUhPh22QacnArAdchf0/edit)
 * [Audio Bible](https://docs.google.com/document/d/1DEDv9oiou2sYwnFzZ-8nnZFfwstBlLLBktnHtKa_J44/edit#heading=h.vq4x3hl2sqet)
 * [Production Plan](https://docs.google.com/document/d/12kR96hoxcOcQQyM7wh4iNydSUQolTRmU19XpRFsCS6A/edit)
-* Authorship document
+* [Authorship document](https://docs.google.com/document/d/1PeyuiX2yIp7ZoVCRiru5zm-qNra6yRdDo023SKdSDMI/edit)
