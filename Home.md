@@ -4,7 +4,7 @@
 ***
 
 ## **Who are we?**
-We are the developing team .Obejotas and we had a dream and a mission. To make the best rpg possible. From this dream we decided to create our own first game as a team: *inserte nombre*
+We are the developing team .Obejotas and we had a dream and a mission. To make the best rpg possible. From this dream we decided to create our own first game as a team: Super Cool Adventures
 
 
 ***
